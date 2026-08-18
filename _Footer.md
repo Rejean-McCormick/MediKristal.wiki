@@ -1,0 +1,1 @@
+MediKristal — early foundational architecture. Research and prototyping only; not validated for direct clinical use. · [kOA-Linux Wiki](https://github.com/Rejean-McCormick/kOA-Linux/wiki) · [MediKristal repository](https://github.com/Rejean-McCormick/MediKristal)
