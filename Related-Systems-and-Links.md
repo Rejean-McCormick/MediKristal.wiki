@@ -54,3 +54,7 @@ integration ≠ authority merge
 ```
 
 MediKristal should preserve this boundary explicitly.
+
+## Episode workflow boundaries
+
+See [Orgo and result return](Orgo-and-Result-Return) for which system owns task state, clinical results and episode decisions.

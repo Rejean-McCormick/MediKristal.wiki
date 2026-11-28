@@ -1,8 +1,13 @@
 # MediKristal
 
-> **MediKristal is a governed, multilingual medical knowledge system: a living reference work in which medical knowledge is formalized as traceable, versioned, machine-readable Kristal artifacts.**
+**Current checkpoint · November 28, 2026.** MediKristal 2.2 can run an entire fictitious episode from clickable intake through questions, simulated tasks, simulated results, reassessment and a signed decision. It also organizes traceable, versioned medical knowledge for human and software readers.
 
-MediKristal is **not an AI doctor**. It does not ask a language model to invent medicine from memory. Its purpose is to organize existing medical knowledge so that humans, conventional software, and AI systems can consult the **same governed corpus**.
+- [Start 2.2 on Windows](Release-2.2-and-Windows)
+- [Run the unified episode](Unified-Episode-Demo)
+- [Read the private dossier and its revision history](Private-Care-Episode)
+- [Understand the Orgo and laboratory boundary](Orgo-and-Result-Return)
+
+The 2.2 workflow uses a local task double and synthetic clinical content. The [October source audit](Code-Status-2026-10-27) documents the earlier reference baseline.
 
 ## The idea in one view
 
@@ -147,21 +152,9 @@ There is no hidden database merge or automatic synchronization of authority.
 
 See [[Distribution through UCKK]].
 
-## Current status
+## Two tracks of development
 
-MediKristal remains an **early foundational architecture**. The immediate objective is not to import all of medicine. It is to prove one small medical domain end-to-end:
-
-```text
-source
-→ normalization
-→ working Kristal
-→ expert review
-→ promotion
-→ Runtime Pack
-→ multilingual query
-→ human/software/AI use
-→ traceable revision
-```
+The 2.2 demonstration proves the workflow and recordkeeping of a single episode. The knowledge track continues to qualify sources, versioned protocols, admission, multilingual rendering and authorized distribution. The [roadmap](Roadmap) describes the remaining integration and clinical validation steps.
 
 ## Start here
 
@@ -175,3 +168,7 @@ source
 - [[AI and MediKristal]]
 - [[Distribution through UCKK]]
 - [[Related Systems and Links]]
+
+## Contrôle des intégrations (27 octobre 2026)
+
+Voir [[Integration-Verification-2026-10-27]] pour les versions et frontières des dépôts satellites, avec preuves et limites.

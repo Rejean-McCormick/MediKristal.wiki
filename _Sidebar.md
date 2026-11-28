@@ -5,6 +5,12 @@
 - [[What MediKristal Is]]
 - [[MediKristal on kOA-Linux]]
 
+**Release 2.2**
+- [Release and Windows setup](Release-2.2-and-Windows)
+- [Unified episode demo](Unified-Episode-Demo)
+- [Private care episode](Private-Care-Episode)
+- [Orgo and result return](Orgo-and-Result-Return)
+
 **Knowledge**
 - [[Medical Source Orchestration]]
 - [[Semantic Medical Graph]]
@@ -25,3 +31,7 @@
 - [[Roadmap]]
 - [[Related Systems and Links]]
 - [[Glossary]]
+
+- [Source-verified code status — October 27, 2026](Code-Status-2026-10-27)
+
+- [[Vérification des intégrations satellites|Integration-Verification-2026-10-27]]

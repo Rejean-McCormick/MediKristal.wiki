@@ -86,3 +86,7 @@ MediKristal can support clinical reasoning without collapsing the distinction be
 validated information / protocol output
 ≠ automated final clinical decision
 ```
+
+## What the 2.2 episode runs
+
+The [unified episode](Unified-Episode-Demo) applies a versioned fictitious procedure to answers collected in that episode. It compares available simulated exams, records authorization, reevaluates after an admitted result, and exposes corrections for a decision review. A completed task does not supply a result. See [the exchange boundary](Orgo-and-Result-Return). Real protocols still require admission for their intended scope.

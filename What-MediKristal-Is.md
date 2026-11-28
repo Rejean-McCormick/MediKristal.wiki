@@ -112,3 +112,7 @@ For any significant result, a mature MediKristal system should be able to answer
 - Can the historical result be reproduced?
 
 That audit trail is part of the knowledge architecture, not an afterthought.
+
+## What is available in 2.2
+
+The [local demonstration](Unified-Episode-Demo) runs a complete synthetic episode from clickable intake to a recorded decision. The corpus and the private episode have separate ownership and access rules. See [release and Windows setup](Release-2.2-and-Windows) for the delivery scope.

@@ -90,3 +90,7 @@ This supports:
 - explicit release management;
 - local policy overlays;
 - safe degradation when networks fail.
+
+## Private episode projection
+
+The [private care episode](Private-Care-Episode) follows a different lifecycle from the publishable knowledge corpus. Its source is the private PostgreSQL record. MediKristal 2.2 provides a versioned JSON dossier, with native Kristal materialization pending.
