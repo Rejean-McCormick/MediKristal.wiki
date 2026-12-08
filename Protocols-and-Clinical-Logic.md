@@ -1,5 +1,25 @@
 # Protocols and Clinical Logic
 
+## Transactional episode and decision boundaries
+
+The 2.2 synthetic episode separates case revision, evaluation run, proposed actions, resource availability, accepted results, care plan and follow-up. The target module architecture assigns these records to their respective owners; the local demonstrator does not certify every target integration. The protocol example below is illustrative, not medical guidance or a validated clinical rule.
+
+A use case checks principal, tenant, expected revision and invariants, commits state with its outbox, and performs external effects after commit. A delayed return must not overwrite a newer case version. `results.accepted`, `workflow.changed`, `care_plan.changed` and `followup.changed` are described operational events with minimal references, aggregate revisions and event IDs; they do not promise exactly-once cross-system delivery. The reader resolves references under current permission.
+
+Qualification requires independent evidence for clinical logic, operational contracts, security and the actual deployment profile. See [Synthetic Episode and Independent Qualification](Synthetic-Episode-and-Independent-Qualification) and [Private Care Episode](Private-Care-Episode).
+
+### Snapshot code landmarks (static review)
+
+- `backend/medikristal/episodes.py` — `Input`, `Start`, `Observations`, `Order`
+- `backend/medikristal/episode_rules.py` — `assessment`, `plans`
+- `backend/medikristal/episode_tasks.py` — `acknowledge_simulated_task`
+- `backend/medikristal/episode_routing.py` — `load_pathway`, `evaluate_pathway`
+- `tests/test_episode_workflow.py` — `command`, `opened`, `collected`, `test_complete_automatic_lab_loop_and_correction`
+- `tests/test_contract_runtime_parity.py` — `test_runtime_route_set_matches_contract_exactly`, `test_served_openapi_is_checked_in_contract`, `test_domain_errors_use_problem_json_and_correlation_id`, `test_packaged_runtime_assets_match_repository_sources`
+- `tests/test_security_and_modes.py` — `test_at015_cross_tenant_uuid_does_not_leak`, `test_at023_paid_mode_does_not_grant_order_permission`, `test_missing_if_match_is_428`, `test_token_cli_emits_case_grants`
+
+Owner documentation: `docs/02-architecture.md`, `docs/30-operational-contracts.md`. Test files are present in the snapshot; their execution was not repeated for this wiki review.
+
 MediKristal separates **medical knowledge** from **rules that act on patient context**.
 
 ## Why protocols are separate

@@ -1,5 +1,9 @@
 # Related Systems and Links
 
+## Backend lineage — byte comparison of the two supplied snapshots (V11)
+
+Under `backend/medikristal/`, the two repos share 24 Python module paths: 18 identical byte-for-byte, six divergent (`app.py`, `episode_casefile.py`, `episode_routing.py`, `episode_rules.py`, `episodes.py`, `intake.py`). Klinik additionally contains nine modules (`episode_constellation.py`, `pathology_overlay.py`, `pathology_reference.py`, `pathos_adapter.py`, `pathos_catalog.py`, `pathos_families.py`, `pathos_workshop.py`, `pathos_workshop_host.py`, `reported_symptoms.py`); there is no MediKristal-only Python module in that scoped directory. This is a source inventory, not a migration or compatibility certification. Shared package names do not imply interchangeable app/API schemas, stores or clinical authority. Preserve owner-specific snapshots and verify payloads and migrations before any reuse. No patient data or clinical decision was examined.
+
 MediKristal sits inside a larger knowledge-to-action ecosystem. The systems below have different responsibilities and should remain distinguishable.
 
 ## Core ecosystem

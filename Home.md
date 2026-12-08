@@ -1,5 +1,10 @@
 # MediKristal
 
+> **December 7, 2026 snapshot update.** The 2.2 demonstration is a synthetic engineering workflow; independent software evidence and clinical authorization are separate.
+
+- [Synthetic Episode and Independent Qualification](Synthetic-Episode-and-Independent-Qualification)
+- [Architecture multilingue cible](Architecture-multilingue-cible)
+
 **Current checkpoint · November 28, 2026.** MediKristal 2.2 can run an entire fictitious episode from clickable intake through questions, simulated tasks, simulated results, reassessment and a signed decision. It also organizes traceable, versioned medical knowledge for human and software readers.
 
 - [Start 2.2 on Windows](Release-2.2-and-Windows)

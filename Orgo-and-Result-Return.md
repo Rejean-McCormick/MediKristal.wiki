@@ -1,5 +1,7 @@
 # Orgo, tasks and result return
 
+> **December 7, 2026 update:** The 2.2 demonstration is a synthetic engineering workflow; independent software evidence and clinical authorization are separate. See [Synthetic Episode and Independent Qualification](Synthetic-Episode-and-Independent-Qualification). Dated evidence below retains its original scope.
+
 | Participant | Responsibility |
 |---|---|
 | MediKristal | Owns the episode, assessed facts, revision of an authorized exam request, admission of results and the subsequent decision. |

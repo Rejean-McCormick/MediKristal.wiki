@@ -131,3 +131,34 @@ Logic                   JSON initially → CQL/FHIR-compatible artifacts
 ```
 
 The objective is not maximum database volume. It is a coherent, traceable medical surface.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Engineering source model, not a clinical source recommendation.
+
+### Registre des sources
+
+Pour chaque source : identifiant stable, éditeur, type, URL officielle, version, langue, juridiction, domaine, fréquence d'actualisation, méthode d'import, checksum, droits et responsable. Stocker séparément accessibilité gratuite, droit d'utilisation, modification, redistribution, entraînement et export. Le mode gratuit exige absence de coût d'accès obligatoire pour le corpus retenu, pas une présomption de domaine public.
+
+| Famille | Candidats | Usage | Ne fournit pas automatiquement |
+|---|---|---|---|
+| Terminologie clinique | SNOMED CT / CA | Concepts, signes, procédures | Probabilités diagnostiques |
+| Observations | LOINC / pCLOCD | Identité des mesures et panels | Disponibilité locale |
+| Classification | ICD-11, ICD-10-CA, CCI selon contrat | Classification maladie/intervention | Protocole clinique détaillé |
+| Médicaments | CCDD, DPD Santé Canada, RxNorm | Substances, produits, formes et codes | Moteur complet interactions/doses |
+| Liaison de vocabulaire | UMLS et mappings officiels | Correspondances existantes | Équivalence valable partout |
+| Phénotypes | HPO, Orphadata, Monarch | Associations et fréquences disponibles | Modèle général calibré |
+| Recommandations | OMS, guides locaux et autres sources autorisées | Fondement des règles | Droit automatique de redistribution |
+| Preuves | Études et revues de précision diagnostique | Paramètres contextualisés | Table universelle directement exécutable |
+| Données de recherche | Cohortes, MIMIC sous conditions | Développement/évaluation | Représentativité de toute population |
+| Dispositifs | Catalogues autorisés, AccessGUDID | Description des produits | Inventaire installé et créneaux |
+
+Sources primaires et liens : chapitre 23. Les conditions sont à revérifier pour chaque version et territoire. Une édition disponible gratuitement au Canada ne garantit pas le même droit de déploiement ailleurs.
+
+### Connecteur d'import
+
+Interface : `discover_versions()`, `fetch(version, checkpoint)`, `verify(raw)`, `parse(raw)`, `normalize(records, mapping_version)`, `report()`. Les téléchargements sont facultatifs et désactivés en offline. Accepter l'import manuel d'une archive fournie sous droits appropriés. Reprise sur checkpoint, limites de débit et taille, vérification TLS, aucun contournement de compte/conditions.
+
+Les archives sont vérifiées contre zip-slip, symlinks dangereux, bombe de décompression et fichiers exécutables inattendus. Parser en processus borné. Une source contenant du texte d'instructions n'autorise aucun appel outil. L'import peut réussir techniquement tout en produisant un corpus non admis.
+
+Source du dépôt : `docs/05-sources.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

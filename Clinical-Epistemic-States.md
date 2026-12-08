@@ -73,3 +73,20 @@ compile ≠ approve
 ```
 
 A proposed mapping, translation, or protocol can be compiled and tested before it is accepted for a clinical trust surface.
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Engineering boundaries only; not clinical validation.
+
+### Final-system boundary: MediKristal as an independent medical-domain application
+
+**Status:** `TARGET_DESIGN` with a **synthetic engineering implementation observed in this source snapshot**. **API:** MediKristal `0.2.0`. **Scope:** FC-20 (medical domain), FC-18 (independent software diagnostics), FC-14 (identity/policy) of the kOA Digital Ecosystem architecture.
+
+### Remaining major qualification steps
+
+- Verify the dependency lock and full application suite in the declared Python 3.12 toolchain. An offline snapshot does not establish the current remote Git revision.
+- Run a real PostgreSQL multi-process concurrency/recovery campaign and approved Docker deployment profile.
+- Obtain independent security and clinical governance review, including intended use, clinical validation and privacy controls, before patient-facing deployment.
+- If future MediKristal→Kristal/other adapter contracts are approved, add pinned producer/consumer fixtures and explicit enforcing policy at both ends.
+
+Source du dépôt : `docs/FINAL_SYSTEM_ENGINEERING_BOUNDARY.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

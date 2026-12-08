@@ -129,3 +129,19 @@ result
 + status
 + release identity
 ```
+
+## Référence propriétaire — snapshot du 7 décembre 2026
+
+Knowledge representation design; not medical truth by itself.
+
+### Preuve quantitative
+
+Une fiche indique la question, population, inclusion/exclusion, setting, prévalence ou recrutement, méthode, test index, standard de référence, seuil, fenêtre temporelle, nombres, estimateur, intervalle, biais, financement/conflits documentés, source et extraction. Une valeur extraite automatiquement est une proposition. Les tableaux 2×2 TP/FP/FN/TN sont conservés lorsqu'ils existent ; les estimations dérivées enregistrent la formule.
+
+Ne pas moyenner arbitrairement deux études. Les synthèses sont des objets distincts avec méthode, sélection et dépendances. Détecter publications reposant sur une même cohorte pour éviter le double comptage. Préserver désaccords et hétérogénéité ; le modèle choisit ses paramètres selon un protocole explicite.
+
+### Graphe d'impact
+
+Maintenir les dépendances Source→Mapping/Assertion→Model/Protocol→Release→Evaluation→Proposal. Changement ou retrait d'une source produit une liste d'impacts. Les cas historiques restent consultables ; les cas actifs concernés peuvent recevoir une tâche de réévaluation. Ne pas republier automatiquement une révision sans contrôles.
+
+Source du dépôt : `docs/06-knowledge.md` (extrait documentaire ; les résultats de test mentionnés sont ceux de la source, non réexécutés pour cette mise à jour).

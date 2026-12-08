@@ -1,5 +1,12 @@
 # Run the unified episode demonstration
 
+## Snapshot contract reference
+
+[Contract shapes in the snapshot](Snapshot-Contract-Reference). Documented contract, not authorization for patient data or production clinical use.
+
+**Snapshot references:** `contracts/openapi.json`, `contracts/episode-de-soins-v2.schema.json`.
+
+
 Open **Nouveau recueil**, select a reason and choose **Préparer le résumé**. Use several reasons if you want to exercise the multi-selection interface. The reasons you select are recorded as reported information. The demonstration asks separately for its fictitious signs.
 
 1. Select **Démarrer le parcours fictif**. Follow the questions on screen. For the standard two-exam fixture, answer **Non**, **Oui**, then **Non**.
@@ -17,3 +24,32 @@ Open **Nouveau recueil**, select a reason and choose **Préparer le résumé**. 
 - A corrected result is a new version. Replaying the same accepted version with the same content does not add a duplicate result.
 
 [Windows setup](Release-2.2-and-Windows) · [Task and result integration](Orgo-and-Result-Return) · [Private care episode](Private-Care-Episode)
+
+## Episode API v2 — source-defined surface
+
+This is the synthetic engineering lane, distinct from the checked-in legacy API contract. `episodes.py` uses per-operation `episode:*` permissions, tenant/case access and explicit input models; mutation headers include `Idempotency-Key` and `If-Match` where declared. The local fictional demo access is confined to its configured local mode; it is not production authentication or authorization for patient information.
+
+| Method | Route | Handler |
+| --- | --- | --- |
+| `GET` | `/api/v2/openapi.json` | `episode_schema` |
+| `GET` | `/api/v2/catalog` | `catalog` |
+| `GET` | `/api/v2/episodes` | `episodes` |
+| `POST` | `/api/v2/episodes` | `start` |
+| `GET` | `/api/v2/episodes/{episode_id}` | `episode` |
+| `GET` | `/api/v2/episodes/{episode_id}/projection` | `episode_projection` |
+| `POST` | `/api/v2/episodes/{episode_id}/observations` | `collect` |
+| `POST` | `/api/v2/episodes/{episode_id}/grants` | `grant` |
+| `POST` | `/api/v2/episodes/{episode_id}/orders` | `order` |
+| `POST` | `/api/v2/episodes/{episode_id}/orders/{order_id}/task-completed` | `complete_task` |
+| `POST` | `/api/v2/episodes/{episode_id}/orders/{order_id}/result` | `lab_result` |
+| `POST` | `/api/v2/episodes/{episode_id}/orders/{order_id}/cancel` | `cancel_order` |
+| `POST` | `/api/v2/episodes/{episode_id}/decision` | `decide` |
+| `POST` | `/api/v2/episodes/{episode_id}/verified-outcome` | `verify_outcome` |
+| `POST` | `/api/v2/episodes/{episode_id}/statistics-consent` | `consent` |
+| `GET` | `/api/v2/resources` | `resources` |
+| `PUT` | `/api/v2/resources/{code}` | `edit_resource` |
+| `GET` | `/api/v2/statistics` | `statistics` |
+| `GET` | `/api/v2/hospital-ops` | `hospital_ops` |
+| `GET` | `/api/v2/references` | `search_references` |
+
+The operation order is observation → order → task receipt → distinct result → decision. Cancellation, corrected result versions, consent and verified outcome have separate operations. The `task-completed` route is not a result, and the `decision` route is not a verified outcome. The route inventory is a static observation of the code, not proof that every call or deployment was exercised.

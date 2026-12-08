@@ -17,6 +17,14 @@ It is intended to make medical knowledge easier to:
 - query through human interfaces, APIs, or AI systems;
 - distribute in authorized forms without losing provenance.
 
+## Current engineering demonstration versus product target
+
+MediKristal 2.2 includes a fictitious unified care episode with intake, observations, simulated task acknowledgement, separate versioned results, reassessment and a decision. The private case projection is not a public Kristal release. The knowledge and source orchestration described below is the broader product target, not a claim of clinical qualification.
+
+The 27 November source report records a Windows offline indexing exercise for 11 public-reference files (BDPP, HPO, ICD-11 MMS, Orphadata and the prescribable RxNorm subset), totaling 6,971,724 indexed records. These are mixed record types, not a count of diagnoses or unique medications. The report explicitly leaves the API/UI connection and controlled-access imports open. It also records incomplete application/deployment qualification. No medical content or patient records are imported by this wiki.
+
+Start with [Release 2.2 and Windows](Release-2.2-and-Windows), [Unified Episode Demo](Unified-Episode-Demo) and [Synthetic episode qualification](Synthetic-Episode-and-Independent-Qualification).
+
 ## What problem it addresses
 
 Medicine already has large, authoritative knowledge systems. The problem is that they were built for different purposes.
