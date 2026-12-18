@@ -1,5 +1,7 @@
 # Run the unified episode demonstration
 
+**Current release:** [2.9 Windows setup](Release-2.9-and-Windows). The workflow below remains a historical description of the synthetic unified episode; actual questions and contract versions depend on the installed release.
+
 ## Snapshot contract reference
 
 [Contract shapes in the snapshot](Snapshot-Contract-Reference). Documented contract, not authorization for patient data or production clinical use.

@@ -1,5 +1,7 @@
 # Contract shapes in the snapshot
 
+**Current application reference:** [2.9 release](Release-2.9-and-Windows); the following extract is dated 7 December and not updated byte-for-byte to the 2.9 snapshot. v1 business contract remains 0.2.0. See [new Studio read-only endpoints](Corpus-Bridges-and-Native-Qualification).
+
 **Snapshot / référence : 2026-12-07.** Documented contract, not authorization for patient data or production clinical use.
 
 Static extract of checked-in descriptors, not a validator. Nested constraints, references, composed schemas and native behavior must be checked in the original files.

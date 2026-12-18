@@ -1,5 +1,7 @@
 # MediKristal 2.2 — Release and Windows setup
 
+**Historical release.** For the current application and native corpus campaign, see [MediKristal 2.9](Release-2.9-and-Windows).
+
 > **December 7, 2026 update:** The 2.2 demonstration is a synthetic engineering workflow; independent software evidence and clinical authorization are separate. See [Synthetic Episode and Independent Qualification](Synthetic-Episode-and-Independent-Qualification). Dated evidence below retains its original scope.
 
 **Release checkpoint · November 28, 2026.** The 2.2 source archive is based on the public MediKristal checkout at `bf6e47f` and includes the unified demonstration. The application release (2.2.0), the existing domain API v1, the episode API v2, and the version of the private dossier format are separate identifiers.

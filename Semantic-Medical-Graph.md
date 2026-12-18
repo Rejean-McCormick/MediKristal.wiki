@@ -1,5 +1,7 @@
 # Semantic Medical Graph
 
+**2.9 implementation checkpoint.** Source-context identities and 1,526,958 verified source occurrences are prepared in native candidate graphs; no generated clinical relation, inference model, reviewed dictionary or intersource mapping is implied. The graph below is the design target; [native corpus bridge evidence](Corpus-Bridges-and-Native-Qualification) describes the actual scope.
+
 MediKristal represents medicine as explicit relationships between independently governed objects.
 
 ## Core graph

@@ -5,7 +5,11 @@
 - [[What MediKristal Is]]
 - [[MediKristal on kOA-Linux]]
 
-**Release 2.2**
+**Current release 2.9**
+- [Release and Windows setup](Release-2.9-and-Windows)
+- [Corpus bridges and qualification](Corpus-Bridges-and-Native-Qualification)
+
+**Historical release 2.2 / episode**
 - [Release and Windows setup](Release-2.2-and-Windows)
 - [Unified episode demo](Unified-Episode-Demo)
 - [Private care episode](Private-Care-Episode)

@@ -1,5 +1,7 @@
 # Trust, Provenance, and Versioning
 
+**2.9 checkpoint.** Inventory receipts, exact index and projection digests, native bridge receipts and source row-set commitments are separate evidence. Cross-source mapping, medical review and publication require their own authority. See [current corpus bridge proof](Corpus-Bridges-and-Native-Qualification).
+
 MediKristal treats provenance and versioning as part of medical knowledge itself.
 
 ## No recommendation without a traceable chain

@@ -1,5 +1,3 @@
-# MediKristal wiki · 2.2 refresh
+# MediKristal wiki · 2.9 refresh
 
-This archive contains the Markdown pages for the MediKristal GitHub Wiki. Apply the pages at the root of the existing wiki checkout and review the diff before publishing. The application release, with its own Windows launcher, is described in [Release and Windows setup](Release-2.2-and-Windows).
-
-Start with [Home](Home) and the navigation in `_Sidebar.md`. The October 2026 audit pages remain available as historical evidence.
+Apply Markdown pages at the root of the existing wiki checkout and review the diff before publishing. The release software is separate. Start with [Home](Home), [Release 2.9](Release-2.9-and-Windows) and [Corpus bridges](Corpus-Bridges-and-Native-Qualification). Earlier audits and releases remain historical.

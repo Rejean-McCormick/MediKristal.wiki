@@ -1,18 +1,15 @@
 # MediKristal
 
-> **December 7, 2026 snapshot update.** The 2.2 demonstration is a synthetic engineering workflow; independent software evidence and clinical authorization are separate.
+> **Current release checkpoint · December 17, 2026 — MediKristal 2.9.0.** The final-system documentation reference is 3.0 (design). The implemented Studio includes automated corpus inventory and five native Kristal bridges, in addition to the local synthetic care episode.
 
-- [Synthetic Episode and Independent Qualification](Synthetic-Episode-and-Independent-Qualification)
+- [Release 2.9 and Windows setup](Release-2.9-and-Windows)
+- [Corpus inventory and native qualification](Corpus-Bridges-and-Native-Qualification)
+- [Run the unified episode (synthetic)](Unified-Episode-Demo)
 - [Architecture multilingue cible](Architecture-multilingue-cible)
 
-**Current checkpoint · November 28, 2026.** MediKristal 2.2 can run an entire fictitious episode from clickable intake through questions, simulated tasks, simulated results, reassessment and a signed decision. It also organizes traceable, versioned medical knowledge for human and software readers.
+The Windows owner reports the five corpus bridges complete: 6,971,724 source rows, 1,526,958 verified source occurrences and 293,111 source-context identities. Four completed statuses were shown in the terminal; RxNorm completion was subsequently declared by the owner and still requires independent local receipt verification. Native structure and local software evidence are distinct from scientific or clinical approval.
 
-- [Start 2.2 on Windows](Release-2.2-and-Windows)
-- [Run the unified episode](Unified-Episode-Demo)
-- [Read the private dossier and its revision history](Private-Care-Episode)
-- [Understand the Orgo and laboratory boundary](Orgo-and-Result-Return)
-
-The 2.2 workflow uses a local task double and synthetic clinical content. The [October source audit](Code-Status-2026-10-27) documents the earlier reference baseline.
+The historical [2.2 demonstration](Release-2.2-and-Windows) and [October source audit](Code-Status-2026-10-27) remain available. The episode uses a local task double and synthetic content; no patient data should be entered.
 
 ## The idea in one view
 
@@ -39,6 +36,7 @@ flowchart TD
 The medical corpus begins with sources that already exist:
 
 - **SNOMED CT / SNOMED CT CA** — symptoms, findings, procedures, clinical concepts;
+- **HPO / Orphadata** — phenotype hierarchy, annotations and rare disease associations;
 - **ICD-11** — diseases and diagnostic classification;
 - **LOINC / pCLOCD** — tests, measurements, observations;
 - **CCDD + Health Canada Drug Product Database (DPD)** — Canadian medication concepts and authorized products;
@@ -159,7 +157,7 @@ See [[Distribution through UCKK]].
 
 ## Two tracks of development
 
-The 2.2 demonstration proves the workflow and recordkeeping of a single episode. The knowledge track continues to qualify sources, versioned protocols, admission, multilingual rendering and authorized distribution. The [roadmap](Roadmap) describes the remaining integration and clinical validation steps.
+The local synthetic demonstration proves workflow and recordkeeping of a fictitious episode. The five indexed-source bridges now provide local candidate-native references; remaining work includes medical lexicons, additional source profiles, reviewed cross-source mappings, versioned clinical protocols, admission and authorized distribution. The [roadmap](Roadmap) describes the remaining integration and clinical validation steps.
 
 ## Start here
 

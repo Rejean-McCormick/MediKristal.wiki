@@ -1,5 +1,7 @@
 # Medical Source Orchestration
 
+**2.9 implementation checkpoint.** The five indexed corpora (CIM-11, DPD, HPO, Orphadata, RxNorm) now have an automated inventory-to-native-candidate bridge. The wider source stack below is a target and inventory catalog, not a statement that all sources have been imported. See [current corpus coverage](Corpus-Bridges-and-Native-Qualification).
+
 MediKristal begins from a simple premise: **there is no single “medical database.”** Medicine is already distributed across terminologies, classifications, drug databases, guideline publishers, local protocols, and clinical standards.
 
 MediKristal does not replace those authorities. It creates a traceable semantic layer between them.
@@ -9,6 +11,8 @@ MediKristal does not replace those authorities. It creates a traceable semantic 
 | Source | Primary role in MediKristal | Official link |
 |---|---|---|
 | **SNOMED CT / SNOMED CT CA** | symptoms, findings, procedures, clinical concepts | [SNOMED International](https://www.snomed.org/) · [Canada Health Infoway](https://infocentral.infoway-inforoute.ca/en/standards/canadian/snomed-ct) |
+| **HPO** | phenotype hierarchy and source annotations | [Human Phenotype Ontology](https://hpo.jax.org/) |
+| **Orphadata** | rare disease reference records and explicit associations | [Orphadata](https://www.orphadata.com/) |
 | **ICD-11** | disease classification and diagnosis grouping | [WHO ICD-11](https://icd.who.int/) |
 | **LOINC** | laboratory tests, measurements, observations, panels | [LOINC](https://loinc.org/) |
 | **pCLOCD** | Canadian laboratory/observation terminology and mappings | [Canada Health Infoway terminology](https://infocentral.infoway-inforoute.ca/en/standards/canadian/terminology) |

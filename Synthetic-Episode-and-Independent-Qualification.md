@@ -1,5 +1,7 @@
 # Synthetic Episode and Independent Qualification
 
+**Current release:** [2.9](Release-2.9-and-Windows). Independent LevelUpDiag 1.3.0 adds MK45 for actual native corpus receipt reconciliation. The dated 2.2 evidence below remains historical.
+
 **December 7, 2026 snapshot review.** The 2.2 demonstration is a synthetic engineering workflow; independent software evidence and clinical authorization are separate.
 
 ## Unified local demo

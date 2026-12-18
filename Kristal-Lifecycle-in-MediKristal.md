@@ -1,5 +1,7 @@
 # Kristal Lifecycle in MediKristal
 
+**2.9 implementation checkpoint.** Five local candidate workspaces use the existing medi-connaissances ARK-15, native v11 roles and source record artifacts. Native checks and qualification are structural, not promotion or activation. See [corpus bridges](Corpus-Bridges-and-Native-Qualification).
+
 MediKristal uses the **Kristal** model to turn a medical claim into a portable, inspectable artifact rather than an anonymous row in a database.
 
 - [Kristal Framework repository](https://github.com/Rejean-McCormick/kristal-framework)

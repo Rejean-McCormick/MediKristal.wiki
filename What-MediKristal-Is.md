@@ -1,5 +1,7 @@
 # What MediKristal Is
 
+**Current release: 2.9.0.** The [release checkpoint](Release-2.9-and-Windows) supersedes the earlier status below. Automated corpus bridges and Studio reference navigation are implemented while the care episode remains synthetic. The product design is broader than the qualified implementation.
+
 ## Short definition
 
 **MediKristal is a medical knowledge compilation and orchestration system that transforms validated medical sources into semantic, versioned, multilingual, queryable, governable Kristal artifacts.**

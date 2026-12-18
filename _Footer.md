@@ -1,1 +1,1 @@
-MediKristal 2.2 · Local demonstration with fictitious data. · [Release and setup](Release-2.2-and-Windows) · [MediKristal repository](https://github.com/Rejean-McCormick/MediKristal)
+MediKristal 2.9 · Local reference engineering and fictitious episode demonstration; no clinical admission. · [Release and setup](Release-2.9-and-Windows) · [MediKristal repository](https://github.com/Rejean-McCormick/MediKristal)

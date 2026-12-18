@@ -1,5 +1,9 @@
 # Roadmap
 
+## December 17, 2026 — massive source bridge checkpoint
+
+The [2.9 release](Release-2.9-and-Windows) delivers the automated five-corpus engineering bridge. The owner reports completion of all five builds; independent receipt verification on Windows remains required. Next: audit inventory for extra sources and rights; add missing parser/bridge profiles and source-bound lexicons; review genuine intersource mappings; build explicit evidence admission and model/protocol linkage; qualify external workflows and eventual clinical use separately. Do not rebuild the same import or treat coverage as a clinical validation. The older phased roadmap below is retained as design/history.
+
 ## November 28, 2026 — unified episode checkpoint
 
 The [2.2 release](Release-2.2-and-Windows) delivers the local simulated episode. The next milestones are:
